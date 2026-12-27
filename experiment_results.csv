@@ -1,0 +1,5 @@
+Model,Params,Train Time (s),Epochs Run,Accuracy,Macro-F1,Precision (Macro),Recall (Macro)
+Baseline (OneHot + 1 Dense),931,15.07,52,0.9474,0.9275,0.9333,0.9343
+Proposed (Embedding + 3 Dense),4413,16.57,41,0.9649,0.9441,0.9524,0.9444
+Var 1 (Embedding + 1 Dense),893,13.45,53,0.9298,0.9117,0.9167,0.9242
+Var 2 (OneHot + 3 Dense),4579,15.77,51,0.9474,0.9275,0.9333,0.9343
