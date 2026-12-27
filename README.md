@@ -1,8 +1,8 @@
-# Sleep Disorder Classification Using Entity Embedding and 3-Layer MLP
+# Sleep Disorder Classification Using Feature Embedding and Multi-Layer Perceptron
 
 Repositori ini berisi kode, bobot model, dan artefak penelitian untuk **UAS Deep Learning** dengan judul:
-- **Indonesia:** Klasifikasi Gangguan Tidur Berbasis Pola Gaya Hidup dan Data Fisiologis Menggunakan Arsitektur Multi-Layer Perceptron dan Embedding Fitur
-- **English:** Sleep Disorder Classification Based on Lifestyle Patterns and Physiological Data Using a Multi-Layer Perceptron and Feature Embedding Architecture
+- **Indonesia:** Klasifikasi Gangguan Tidur Menggunakan Embedding Fitur dan Multi-Layer Perceptron
+- **English:** Sleep Disorder Classification Using Feature Embedding and Multi-Layer Perceptron
 
 ## Sumber Dataset
 - **Dataset:** Sleep Health and Lifestyle Dataset (Kaggle)
